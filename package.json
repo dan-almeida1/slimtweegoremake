@@ -1,0 +1,41 @@
+{
+  "name": "slim-tweego-remake",
+  "version": "1.0.0",
+  "description": "",
+  "main": "./dist/index.html",
+  "config": {
+    "format": "SugarCube"
+  },
+  "scripts": {
+    "build-once": "gulp build && tweego -f sugarcube-2 -o dist/index.html --head=src/head-content.html project",
+    "watch:gulp": "gulp default",
+    "watch:twee": "tweego -f sugarcube-2 -w -o dist/index.html --head=src/head-content.html project"
+  },
+  "keywords": [
+    "twine",
+    "tweego",
+    "twee"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@babel/core": "^7.28.4",
+    "@babel/plugin-external-helpers": "^7.27.1",
+    "@babel/preset-env": "^7.28.3",
+    "autoprefixer": "^10.4.21",
+    "del": "^8.0.0",
+    "gulp": "^5.0.1",
+    "gulp-autoprefixer": "^10.0.0",
+    "gulp-babel": "^8.0.0",
+    "gulp-clean-css": "^4.3.0",
+    "gulp-cli": "^3.1.0",
+    "gulp-concat": "^2.6.1",
+    "gulp-csslint": "^1.0.1",
+    "gulp-jshint": "^2.1.0",
+    "gulp-noop": "^1.0.1",
+    "gulp-sass": "^6.0.1",
+    "gulp-uglify": "^3.0.2",
+    "jshint": "^2.13.6",
+    "sass": "^1.92.1"
+  }
+}
